@@ -1,6 +1,6 @@
 # Maintainer: MicLeh <micleh at proton dot me>
 _pkgname=capacities
-_version=1.67.13
+_version=1.67.19
 pkgname=${_pkgname}
 pkgver=${_version}
 pkgrel=1
@@ -27,15 +27,9 @@ source_x86_64=(
 source_aarch64=(
   "Capacities-${pkgver}-arm64.tar.gz::https://2vks4.upcloudobjects.com/capacities-desktop-app/Capacities-${pkgver}-arm64.tar.gz"
 )
-sha256sums=(
-  '9df60bf4846adad4ea49f2c4ba6231141bd1454a62513017f5fe684c733c1bbf'
-)
-sha256sums_x86_64=(
-  '60b5a732b3bd4d98a9c7a7b6efba98999ac496e0b6e228a29ec4357b5531e1cb'
-)
-sha256sums_aarch64=(
-  '29a22dc99b13655038bda2eca09ebb2f790847436edfd2cbf17f2d535ebbae24'
-)
+sha256sums=('9df60bf4846adad4ea49f2c4ba6231141bd1454a62513017f5fe684c733c1bbf')
+sha256sums_x86_64=('c74fced68384d22063a89cc21a9ec3432a8ba0412219c41b1c4203b88d5c24b1')
+sha256sums_aarch64=('43122e1bd22311e6f05989dc92b28dce5aa7183152588d880e4f1ace9613d1f4')
 
 package() {
   if [[ "${CARCH}" == "aarch64" ]]; then
